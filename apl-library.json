@@ -1,20 +1,20 @@
 {
-  "name": "canoser",
-  "package": "canoser",
-  "version": "1.0.0",
-  "title": "مكتبة canoser — مكتبة canoser للغة APL للغة APL",
-  "description": "مكتبة canoser للغة APL. كلمات عربية للغة APL تلف حزمة canoser.",
-  "entry": "canoser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "canoser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "canoser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-canoser"
+ "name": "canoser",
+ "package": "canoser",
+ "version": "1.0.0",
+ "title": "مكتبة canoser للغة APL",
+ "description": "مكتبة canoser للغة APL. كلمات عربية للغة APL تلف حزمة canoser.",
+ "entry": "canoser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "canoser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "canoser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-canoser"
 }
