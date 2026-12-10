@@ -3,7 +3,7 @@
  "package": "canoser",
  "version": "1.0.0",
  "title": "مكتبة canoser للغة APL",
- "description": "مكتبة canoser للغة APL. كلمات عربية للغة APL تلف حزمة canoser.",
+ "description": "تسلسل بيانات Libra Canonical Serialization بأسماء عربية: التحويل إلى بايتات وفكّه.",
  "entry": "canoser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
